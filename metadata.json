@@ -1,0 +1,6 @@
+{
+  "name": "OmniOCR - Unified Recognition Platform",
+  "description": "A powerful, unified OCR platform supporting multiple engines, custom configurations (YAML/Markdown), and secure user isolation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
